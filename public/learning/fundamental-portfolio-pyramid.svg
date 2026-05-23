@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 320" role="img" aria-labelledby="t">
+  <title id="t">Portfolio construction pyramid</title>
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <text x="320" y="28" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" font-weight="700" fill="#0f172a">Beginner Fundamental Portfolio Pyramid</text>
+  <polygon points="320,70 560,270 80,270" fill="#f8fafc" stroke="#cbd5e1"/>
+  <polygon points="320,70 470,190 170,190" fill="#dbeafe" stroke="#93c5fd"/>
+  <polygon points="320,120 430,210 210,210" fill="#dcfce7" stroke="#86efac"/>
+  <polygon points="320,160 390,230 250,230" fill="#fde68a" stroke="#fcd34d"/>
+  <g font-family="Arial,sans-serif" font-size="12" fill="#0f172a" text-anchor="middle">
+    <text x="320" y="146">Core Compounders 40-60%</text>
+    <text x="320" y="198">Growth Bucket 20-35%</text>
+    <text x="320" y="222">Cyclical/Tactical 0-15%</text>
+    <text x="320" y="262">Cash Buffer 10-20%</text>
+  </g>
+</svg>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" role="img" aria-labelledby="t">
+  <title id="t">Annual report reading workflow</title>
+  <rect width="100%" height="100%" fill="#f8fafc"/>
+  <text x="360" y="28" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" font-weight="700" fill="#0f172a">Annual Report Workflow</text>
+  <g font-family="Arial,sans-serif" font-size="12" fill="#0f172a" text-anchor="middle">
+    <rect x="20" y="80" width="110" height="46" rx="8" fill="#dbeafe"/><text x="75" y="108">Business</text>
+    <rect x="145" y="80" width="110" height="46" rx="8" fill="#e2e8f0"/><text x="200" y="108">MD&amp;A</text>
+    <rect x="270" y="80" width="110" height="46" rx="8" fill="#dcfce7"/><text x="325" y="108">Financials</text>
+    <rect x="395" y="80" width="110" height="46" rx="8" fill="#fee2e2"/><text x="450" y="108">Notes</text>
+    <rect x="520" y="80" width="110" height="46" rx="8" fill="#fef3c7"/><text x="575" y="108">Auditor</text>
+    <rect x="645" y="80" width="55" height="46" rx="8" fill="#ede9fe"/><text x="672" y="108" font-size="10">Gov</text>
+  </g>
+  <g stroke="#64748b" stroke-width="2" fill="none">
+    <path d="M130 103 L145 103"/><path d="M255 103 L270 103"/><path d="M380 103 L395 103"/><path d="M505 103 L520 103"/><path d="M630 103 L645 103"/>
+  </g>
+  <text x="360" y="175" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="#334155">Extract: model, growth drivers, risks, debt, governance, auditor flags</text>
+  <rect x="165" y="195" width="390" height="68" rx="10" fill="#ffffff" stroke="#cbd5e1"/>
+  <text x="360" y="220" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" fill="#0f172a">Output: One-page thesis + valuation range + invalidation triggers</text>
+  <text x="360" y="242" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" fill="#64748b">Do not jump from ratio page to buy decision.</text>
+</svg>

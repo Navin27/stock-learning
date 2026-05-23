@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 320" role="img" aria-labelledby="t">
+  <title id="t">Red flag funnel for fundamentals</title>
+  <rect width="100%" height="100%" fill="#fff7f7"/>
+  <text x="320" y="28" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" font-weight="700" fill="#7f1d1d">Fundamental Red Flag Funnel</text>
+  <polygon points="80,70 560,70 500,120 140,120" fill="#fee2e2" stroke="#ef4444"/>
+  <polygon points="140,120 500,120 450,170 190,170" fill="#fecaca" stroke="#ef4444"/>
+  <polygon points="190,170 450,170 410,220 230,220" fill="#fca5a5" stroke="#ef4444"/>
+  <polygon points="230,220 410,220 380,260 260,260" fill="#f87171" stroke="#ef4444"/>
+  <g font-family="Arial,sans-serif" font-size="12" fill="#7f1d1d" text-anchor="middle">
+    <text x="320" y="100">PAT up but CFO weak | Receivables spike</text>
+    <text x="320" y="150">Promoter pledge rising | Related-party concerns</text>
+    <text x="320" y="200">Auditor stress | One-off income dependence</text>
+    <text x="320" y="245" fill="#450a0a" font-weight="700">Avoid / Deep caution for beginners</text>
+  </g>
+</svg>

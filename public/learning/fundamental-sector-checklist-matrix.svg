@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 320" role="img" aria-labelledby="t">
+  <title id="t">Sector checklist matrix</title>
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <text x="380" y="24" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" font-weight="700" fill="#0f172a">Sector Fundamental Checklist Matrix</text>
+  <g font-family="Arial,sans-serif" font-size="12" fill="#0f172a">
+    <text x="24" y="58" font-weight="700">Sector</text><text x="180" y="58" font-weight="700">Primary Drivers</text><text x="470" y="58" font-weight="700">Risk Triggers</text>
+    <line x1="20" y1="66" x2="740" y2="66" stroke="#cbd5e1"/>
+    <text x="24" y="95">IT Services</text><text x="180" y="95">Deal wins, utilization, attrition</text><text x="470" y="95">Pricing pressure, client concentration</text>
+    <text x="24" y="130">FMCG</text><text x="180" y="130">Volume growth, pricing power</text><text x="470" y="130">Raw material shock, rural slowdown</text>
+    <text x="24" y="165">Manufacturing</text><text x="180" y="165">Capacity use, order quality</text><text x="470" y="165">Receivables stretch, debt cycle</text>
+    <text x="24" y="200">Pharma</text><text x="180" y="200">Pipeline, compliance, mix</text><text x="470" y="200">Regulatory warning, one-off launches</text>
+    <text x="24" y="235">Banks/NBFC</text><text x="180" y="235">NIM, growth quality, NPA</text><text x="470" y="235">Provision miss, GNPA/NNPA uptrend</text>
+  </g>
+  <rect x="20" y="260" width="720" height="40" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="380" y="285" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" fill="#334155">Same ratio thresholds do not work across sectors. Analyze business model first.</text>
+</svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 320" role="img" aria-labelledby="t">
+  <title id="t">Case study scorecard</title>
+  <rect width="100%" height="100%" fill="#f8fafc"/>
+  <text x="380" y="24" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" font-weight="700" fill="#0f172a">Case Study Scorecard (Quality vs Value Trap)</text>
+  <g font-family="Arial,sans-serif" font-size="12" fill="#0f172a">
+    <text x="40" y="62" font-weight="700">Metric</text><text x="300" y="62" font-weight="700">Stock A</text><text x="520" y="62" font-weight="700">Stock B</text><text x="690" y="62" font-weight="700">Weight</text>
+    <line x1="30" y1="70" x2="730" y2="70" stroke="#cbd5e1"/>
+    <text x="40" y="102">Growth durability</text><text x="300" y="102">/5</text><text x="520" y="102">/5</text><text x="690" y="102">25%</text>
+    <text x="40" y="134">Balance-sheet strength</text><text x="300" y="134">/5</text><text x="520" y="134">/5</text><text x="690" y="134">20%</text>
+    <text x="40" y="166">Cash-flow quality</text><text x="300" y="166">/5</text><text x="520" y="166">/5</text><text x="690" y="166">20%</text>
+    <text x="40" y="198">Governance confidence</text><text x="300" y="198">/5</text><text x="520" y="198">/5</text><text x="690" y="198">20%</text>
+    <text x="40" y="230">Valuation attractiveness</text><text x="300" y="230">/5</text><text x="520" y="230">/5</text><text x="690" y="230">15%</text>
+  </g>
+  <rect x="30" y="250" width="700" height="50" rx="8" fill="#ffffff" stroke="#cbd5e1"/>
+  <text x="380" y="280" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" fill="#334155">Decision: Buy A / Buy B / Pass. Include invalidation and risk controls.</text>
+</svg>

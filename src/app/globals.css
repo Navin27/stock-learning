@@ -1,0 +1,25 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --surface: 248 250 252;
+  --surface-muted: 241 245 249;
+  --accent: 14 165 233;
+  --accent-dim: 2 132 199;
+  --profit: 34 197 94;
+  --loss: 239 68 68;
+}
+
+.dark {
+  --surface: 15 23 42;
+  --surface-muted: 30 41 59;
+  --accent: 56 189 248;
+  --accent-dim: 125 211 252;
+  --profit: 74 222 128;
+  --loss: 248 113 113;
+}
+
+body {
+  @apply bg-surface text-slate-900 antialiased dark:text-slate-100;
+}
